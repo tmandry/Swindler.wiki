@@ -10,6 +10,8 @@ Start using Swindler on a real project. Use that to guide changes to the API.
 
 ## 0.2 beta
 
+Make any changes to, and attempt to finalize, the basic API.
+
 Add higher-level features, possibly:
 - a window-layering function
 - keyboard shortcut support
